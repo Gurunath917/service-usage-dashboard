@@ -1,0 +1,40 @@
+# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python test and coverage output
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Node dependencies and generated frontend output
+node_modules/
+dist/
+build/
+.vite/
+.cache/
+coverage/
+
+# Local environment files (keep example templates trackable)
+.env
+.env.*
+!.env.example
+.envrc
+
+# Logs, temporary files, and operating-system metadata
+*.log
+logs/
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*.orig
+*~
+Thumbs.db
+.DS_Store
+Desktop.ini
